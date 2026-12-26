@@ -41,6 +41,9 @@ overrides:
   d3-zoom>d3-selection: ^3.0.0
   d3-zoom>d3-transition: ^3.0.1
 
+patchedDependencies:
+  react-simple-maps@5.0.5: 8d58356d0e3feec0218ac56d16cbe77255c17cdab199b0c44d1d91401e26005f
+
 importers:
 
   .:
@@ -196,8 +199,8 @@ importers:
         specifier: ^4.24.0
         version: 4.24.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-simple-maps:
-        specifier: ^5.0.5
-        version: 5.0.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 5.0.5
+        version: 5.0.5(patch_hash=8d58356d0e3feec0218ac56d16cbe77255c17cdab199b0c44d1d91401e26005f)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-window:
         specifier: ^2.5.3
         version: 2.5.3(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -10219,7 +10222,7 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.0
 
-  react-simple-maps@5.0.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-simple-maps@5.0.5(patch_hash=8d58356d0e3feec0218ac56d16cbe77255c17cdab199b0c44d1d91401e26005f)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@types/d3-geo': 3.1.1
       '@types/d3-zoom': 3.0.9

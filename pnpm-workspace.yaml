@@ -55,3 +55,5 @@ overrides:
   'd3-zoom>d3-drag': ^3.0.0
   'd3-zoom>d3-selection': ^3.0.0
   'd3-zoom>d3-transition': ^3.0.1
+patchedDependencies:
+  react-simple-maps@5.0.5: patches/react-simple-maps@5.0.5.patch
