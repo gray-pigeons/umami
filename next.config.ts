@@ -207,6 +207,7 @@ if (isProd && cloudMode) {
 
 /** @type {import('next').NextConfig} */
 export default withNextIntl({
+  transpilePackages: ['react-simple-maps'],
   reactStrictMode: false,
   devIndicators: {
     position: 'bottom-right',
